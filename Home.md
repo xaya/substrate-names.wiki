@@ -8,7 +8,7 @@ This tutorial uses Ubuntu Linux.
 
 You must first get the Substrate prerequisites. To do that, follow the [Substrate "Set Up Your Computer" tutorial](https://substrate.dev/docs/en/next/tutorials/creating-your-first-substrate-chain/setup#prerequisites).
 
-In short, run the following commands to setup your compter:
+In short, run the following commands to setup your build environment:
 
     sudo apt-get install curl
     curl https://getsubstrate.io -sSf | bash -s -- --fast
