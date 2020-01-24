@@ -16,9 +16,6 @@ In short, run the following commands to setup your compter:
     curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
     echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
     sudo apt update && sudo apt install yarn
-    rustup update nightly
-    rustup update stable
-    rustup target add wasm32-unknown-unknown --toolchain nightly
 
 ## Get Xaya Substrate Names Pallet
 
