@@ -86,7 +86,7 @@ You'll see some output in the Events panel to the right of the Extrinsics sectio
 
 The name and value are hex encoded. `0x4d79206e616d65` is "My name" and `0x536f6d652076616c7565` is "Some value". 
 
-If you try to create a name that already exists, or update a name that you do not own, you will receive an error message in the Events panel similar to as follows:
+If you try to create a name that already exists or update a name that you do not own, you will receive an error message in the Events panel similar to as follows:
 
     X Blocks Ago
     system:ExtrinsicFailed:: (phase={"ApplyExtrinsic":1})-21
