@@ -2,7 +2,7 @@
 
 The [Xaya Substrate Names pallet](https://github.com/xaya/substrate-names) adds name functionality to [Substrate](https://substrate.dev/)-based blockchains.
 
-This tutorial uses Ubuntu Linux. 
+This tutorial uses Ubuntu 18.04 
 
 ## Get Substrate Prerequisites
 
